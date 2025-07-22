@@ -35,7 +35,7 @@ You can only have one of the following abilities at a time, determined by your e
 
 ---
 
-## **Fathom** - Anchor
+## **Fathom** 
 ![anchor](https://github.com/user-attachments/assets/a783bf4c-3f33-4af4-8bdf-df5253166f7a)
 ### Passive: BONK
 - **On-Hit:** Melee attacks apply 2 seconds of **Slowness**.
@@ -52,7 +52,7 @@ You can only have one of the following abilities at a time, determined by your e
 
 ---
 
-## **Zephyr** - Wind Blade
+## **Zephyr** 
 ![wind_blade](https://github.com/user-attachments/assets/cf82bf07-5503-46e3-baf5-502f19e45328)
 ### Ability: Dash
 - **Activation:** Hold **Right-Click** while aiming at a living entity.
