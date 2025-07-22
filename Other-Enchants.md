@@ -3,7 +3,7 @@
 ### Impaling (I-V)
 The `Impaling` enchantment has been reworked to be more versatile and powerful in wet conditions. It can be applied to **Trident** and **Anchor** .
 
-The enchantment now applies its bonus damage to **any mob type** (not just aquatic mobs) as long as one of the following conditions is met:
+The enchantment now applies its bonus damage to **any mob type** (not just aquatic mobs) as long as:
 *   The attacker is standing in water.
 *   It is currently raining in the world.
 
