@@ -1,4 +1,3 @@
-## **Hex**
 ![scythe](https://github.com/user-attachments/assets/654447f3-94ab-4f0c-88c9-05beba1f6190)
 - Killing any entity harvests **1 Soul**.
 - Hex can hold a maximum of **10 Souls**. Souls are used to activate abilities.
