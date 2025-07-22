@@ -31,6 +31,7 @@ You can only have one of the following abilities at a time, determined by your e
 
 ### Enchantments
 - `Sanguine Covenant (I)`: Reduces the health penalty for using abilities without enough souls from 1 heart to half a heart per soul.
+- `Rend (I-V)`: 10% chance per level to rend 1 soul and apply mining fatigue for 2 seconds on hit (chance is based on damage dealt, you could get more then 50% with buffs like strength :>).
 - `Flowstate (I-II)`: Replaces the `Rupture` ability with `Flowstate`.
 
 ---
