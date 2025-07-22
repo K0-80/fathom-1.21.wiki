@@ -2,7 +2,7 @@
 * [[Home]]
 
 ---
-### New Weapons and Enchants
+### Weapons and Enchants
 * [[Hex]]
 * [[Fathom]]
 * [[Zephyr]]
