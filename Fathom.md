@@ -1,4 +1,3 @@
-## **Fathom** 
 ![anchor](https://github.com/user-attachments/assets/a783bf4c-3f33-4af4-8bdf-df5253166f7a)
 ### Passive: BONK
 - **On-Hit:** Melee attacks apply 2 seconds of **Slowness**.
