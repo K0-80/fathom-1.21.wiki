@@ -8,7 +8,8 @@ If you have any ideas feel free to contact me on discord `K08.`
 
 ---
 
-## **Hex** - Scythe
+## **Hex**
+![scythe](https://github.com/user-attachments/assets/654447f3-94ab-4f0c-88c9-05beba1f6190)
 - Killing any entity harvests **1 Soul**.
 - Hex can hold a maximum of **10 Souls**. Souls are used to activate abilities.
 - Without enough souls, Hex will drain your health to cover the difference (**1 heart = 1 soul**).
@@ -35,7 +36,7 @@ You can only have one of the following abilities at a time, determined by your e
 ---
 
 ## **Fathom** - Anchor
-
+![anchor](https://github.com/user-attachments/assets/a783bf4c-3f33-4af4-8bdf-df5253166f7a)
 ### Passive: BONK
 - **On-Hit:** Melee attacks apply 2 seconds of **Slowness**.
 
@@ -52,7 +53,7 @@ You can only have one of the following abilities at a time, determined by your e
 ---
 
 ## **Zephyr** - Wind Blade
-
+![wind_blade](https://github.com/user-attachments/assets/cf82bf07-5503-46e3-baf5-502f19e45328)
 ### Ability: Dash
 - **Activation:** Hold **Right-Click** while aiming at a living entity.
 - **Cooldown:** 3 seconds.
