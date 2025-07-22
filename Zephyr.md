@@ -1,4 +1,3 @@
-## **Zephyr** 
 ![wind_blade](https://github.com/user-attachments/assets/cf82bf07-5503-46e3-baf5-502f19e45328)
 ### Ability: Dash
 - **Activation:** Hold **Right-Click** while aiming at a living entity.
