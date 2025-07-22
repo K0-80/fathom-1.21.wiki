@@ -17,27 +17,24 @@ This page details the custom status effects introduced by the Fathom mod.
 
 ---
 
-## ![stunnned icon ](https://github.com/K0-80/fathom-1.21/blob/master/src/main/resources/assets/fathom/textures/mob_effect/stunned.png?raw=true) Stunned
-
-*Your senses are overwhelmed.*
-
-*   **Stunned** renders the target completely incapacitated for its duration.
-    *   Affected entities cannot move, jump, attack, or use items.
-
----
-
 ## ![Marked iocon](https://github.com/K0-80/fathom-1.21/blob/master/src/main/resources/assets/fathom/textures/mob_effect/wind_glow.png?raw=true) Marked
 
 *A vulnerability has been exposed.*
 
 *   **Marked** makes the target more susceptible to damage.
-    *   The target takes a small amount of additional damage from all incoming sources.
+    *   dose fk all for now
 
 ---
 
 ## ![veil icon](https://github.com/K0-80/fathom-1.21/blob/master/src/main/resources/assets/fathom/textures/mob_effect/mithril_veil.png?raw=true) Mithril Veil
 
-*An ancient, dormant power surrounds you.*
-
 *   This is a placeholder effect that currently has no gameplay function.
-    *   Its purpose will be revealed in a future update.
+    *   dose fk all for now
+
+---
+
+## ![stunnned icon ](https://github.com/K0-80/fathom-1.21/blob/master/src/main/resources/assets/fathom/textures/mob_effect/stunned.png?raw=true) Stunned
+
+*   **Stunned** renders the target completely incapacitated for its duration.
+    *   dose fk all for now oh wait no this one actually dose somrthing but its gliched as hell
+
