@@ -4,7 +4,7 @@ Am trying to make a mod that focuses on fast paced PVP, where mechanics can be c
 
 everything here is subject to change as I've had little to no actual testing with these items yet :)
 
-If you have any ideas feel free to contact me on discord 'K08.'
+If you have any ideas feel free to contact me on discord `K08.`
 
 ---
 
