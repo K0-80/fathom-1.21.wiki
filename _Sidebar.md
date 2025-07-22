@@ -10,6 +10,7 @@
 ---
 ### Mechanics
 * [[Status Effects]]
+* [[Other Enchants]]
 
 ---
 ### General
