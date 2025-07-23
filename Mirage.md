@@ -12,5 +12,4 @@
 ### Enchantments
 - `Shatter (I-III)`: When your clone is destroyed (either by `Phase-Swap` or by expiring), it shatters, dealing 2/3/4 hearts of magic damage to all enemies within a 4-block radius.
 - `Projection (I)` Clone is summoned a few blocks in front of you, clone can be summoned through blocks.
-- `Phase-Shift (I-III)` Teleport forward 2/4/6 blocks when summoning a clone.
-
+- `Phase-Shift (I-III)` Teleport 2/4/6 blocks forward  when summoning a clone. If `projection` is active, teleport 2/4/6 blocks backward instead
