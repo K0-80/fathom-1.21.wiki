@@ -1,4 +1,4 @@
-![crystalline_prism](https://github.com/user-attachments/assets/6df79cae-ce8a-4467-88f6-28822527fc79)
+![mirage](https://github.com/user-attachments/assets/e60f36d1-79fc-4eb0-bda6-1bc56bf08bbb)
 
 "In the midst of chaos, find opportunity."
 
