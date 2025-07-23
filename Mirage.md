@@ -1,4 +1,4 @@
-![mirage](https://github.com/user-attachments/assets/e60f36d1-79fc-4eb0-bda6-1bc56bf08bbb)
+![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
 
 "In the midst of chaos, find opportunity."
 
