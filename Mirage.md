@@ -1,6 +1,5 @@
-![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
-
 "In the midst of chaos, find opportunity."
+![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
 
 ### Passive: Shimmer (maybe might not add this caz hitboxes exist :<)
 - **On-Hit (when you take damage):** You become visually distorted for 1 second, making you harder to track and follow up on. This effect does not grant invisibility or invincibility.
