@@ -6,6 +6,7 @@
 * [[Hex]]
 * [[Fathom]]
 * [[Zephyr]]
+* [[Mirage]]
 
 ---
 ### Mechanics
