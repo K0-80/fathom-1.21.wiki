@@ -11,3 +11,5 @@
 - `Momentum (I-III)`: Increases the projectile velocity of the thrown anchor (by a lot).
 - `Maelstrom (I-III)`: Anchor can no longer hit entities, instead pulling any any nearby entities towards it when it lands.
 - `Resonance (I-III)`: Anchor now deals knockback to entities hit.
+
+Maelstrom and Resonance are mutually exclusive.
