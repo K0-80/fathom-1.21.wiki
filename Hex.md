@@ -10,7 +10,7 @@ You can only have one of the following abilities at a time, determined by your e
 #### Rupture (Default Ability)
 - **Activation:** Hold **Right-Click** for 1.5 seconds.
 - **Cost:** **8 Souls**. Souls consumed beyond this cost (up to 2) enhance the ability.
-- **Effect:** Creates a blood ring that applies the **[Anchored](https://github.com/K0-80/fathom-1.21/wiki/Status-Effects#-anchored)** status effect, temporarily rooting all enemies within the radius. A higher soul cost increases the radius, duration, and reduces the cooldown.
+- **Effect:** Creates a blood ring that applies the **[Anchored](https://github.com/K0-80/fathom-1.21/wiki/Status-Effects#-anchored)** status effect, temporarily disabling movement abilities for all enemies within the radius. A higher soul cost increases the radius, duration, and reduces the cooldown.
 
 #### Flowstate (Enchantment Ability)
 - **Activation:** Requires the `Flowstate` enchantment.
