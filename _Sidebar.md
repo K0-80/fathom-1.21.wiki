@@ -11,7 +11,7 @@
 ---
 ### Mechanics
 * [[Status Effects]]
-* [[Enchants Changes]]
+* [[Enchant Changes]]
 * [[Item Changes]]
 * [[Other]]
 
