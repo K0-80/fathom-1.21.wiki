@@ -1,7 +1,3 @@
-Of course. Here is the "Mirage" wiki page reformatted to match the style and structure of the "Scythe" example you provided.
-
-***
-
 "In the midst of chaos, find opportunity."
 ![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
 - The Mirage's power revolves around a stationary **Clone**.
