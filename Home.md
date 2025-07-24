@@ -7,4 +7,4 @@ everything here is subject to change as I've had little to no actual testing wit
 
 If you have any ideas or suggestions feel free to contact me on discord `K08.`
 
-currently the mod is only for 1.21, I don't play to update for now as I still want to add more features first 
+currently the mod is only for 1.21, I don't plan to update for now as I still want to add more features first 
