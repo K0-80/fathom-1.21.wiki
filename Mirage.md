@@ -18,4 +18,4 @@
 - `Phase-Shift (I-III)`:
     - **Normal:** Teleport 2/4/6 blocks forward when summoning a clone.
     - **While Shifting:** Teleport 2/4/6 blocks backward instead.
-- `Tether (I-IV)`: Replaces `Phase-Swap` with a projectile. On hit, create a tether that links the target and your clone. After a few seconds, if the target is still within 25 blocks and in line of sight of the clone, they are teleported to it. The tether breaks if the clone is destroyed, line of sight is broken, or the target moves out of range.
+- `Tether (I-IV)`: Replaces `Phase-Swap` with a projectile. On hit, create a tether that links the target and your clone. After a few ticks, if the target is still within 25 blocks and in line of sight of the clone, they are teleported to it. The tether breaks if the clone is destroyed, line of sight is broken, or the target moves out of range.
