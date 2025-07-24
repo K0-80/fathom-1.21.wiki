@@ -4,7 +4,7 @@
 - The Clone can be destroyed in 1 hit by player damage and expires after **15 seconds**.
 - Anyone who hits the clone is tagged with the **Amethyst** effect.
 
-#### Passive: Enlightened
+#### Passive: Enlightened (not implmented)
 - **On-Hit:** If you and your target are not grounded, summon a dagger that deals additional magic damage and applies a short burst of levitation to both you and your target.
 
 #### Active Ability: Echo // Phase-Swap
