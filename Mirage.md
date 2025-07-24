@@ -1,14 +1,19 @@
 "In the midst of chaos, find opportunity."
 ![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
 
-### Passive: Shimmer (maybe might not add this caz hitboxes exist :<)
-- **On-Hit (when you take damage):** You become visually distorted for 1 second, making you harder to track and follow up on. This effect does not grant invisibility or invincibility.
+### Passive: Enlightened
+- **On-Hit :** If you and your target is not grounded, summon a dagger to do additional magic damage and apply a short burst of levitation to both you and your target.
 
 ### Ability: Echo // Phase-Swap
-- **Activation:** **Right-Click** to place a stationary clone of yourself at your current location (expires after 15 seconds). If a clone already exists, teleport to your active clone's location, destroying the clone.
+- **Activation:** **Right-Click** to place a stationary clone of yourself at your current location. If a clone already exists, teleport to your active clone's location, destroying the clone.
 - **Cooldown:** 1 second.
 
+### Clone:
+- Anyone who hits the clone is tagged with the amethyst effect.
+- Can only be destroyed with player damage, can be destroyed with 1 hit.
+- Expires after 15 seconds.
+
 ### Enchantments
-- `Shatter (I-III)`: When your clone is destroyed (either by `Phase-Swap` or by expiring), it shatters, dealing 2/3/4 hearts of magic damage to all enemies within a 4-block radius.
+- `Shatter (I-III)`: When your clone is destroyed (either by `Phase-Swap` or by expiring), it shatters, dealing 1/2/3 hearts of magic damage to all enemies within a 3-block radius and applies amethyst effect.
 - `Projection (I)` Clone is summoned a few blocks in front of you, clone can be summoned through blocks.
-- `Phase-Shift (I-III)` Teleport 2/4/6 blocks forward  when summoning a clone. If `projection` is active, teleport 2/4/6 blocks backward instead
+- `Phase-Shift (I-III)` Teleport 2/4/6 blocks forward  when summoning a clone. If Shifting, teleport 2/4/6 blocks backward instead
