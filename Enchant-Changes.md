@@ -9,5 +9,5 @@ The enchantment now applies its bonus damage to **any mob type** (not just aquat
 
 Oh also :> , if it is **thundering** , the bonus damage from Impaling is *slightly buffed*.
 
-### Impaling (I-III)
+### Looting (I-III)
 Looting can now be applied to axes and all custom weapons.
