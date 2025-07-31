@@ -9,6 +9,8 @@ _"What is broken can be remade."_
     - **Active:** Mends instantly upon killing another player.
 - Only obtainable from Evokers in a Woodland Mansion.
 
+## New Items
+
 ### ![Q-Tip Image](https://raw.githubusercontent.com/K0-80/fathom-1.21/master/src/main/resources/assets/fathom/textures/item/qtip.png) Q-Tip
 - **Obtain a blank Q-Tip:** Hit any sheep with a stick.
 - **Create a Sampled Q-Tip:** Hit another player with a blank Q-Tip.
