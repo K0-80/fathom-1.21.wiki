@@ -21,5 +21,9 @@ _"What is broken can be remade."_
 - May be used for more intresting stuff in the future
 
 ### Mending Slate
-<img width="250" height="136" alt="{3DF9BFB9-36CD-4505-8F6E-83A3D4AB7E54}" src="https://github.com/user-attachments/assets/7678d25a-92cc-4259-aff0-aa9cfc7c0f2e" />
+<img width="255" height="120" alt="{5D67F095-9C9C-4BB9-862D-AB223458963A}" src="https://github.com/user-attachments/assets/b29d9c9e-8840-4216-ac03-afd661b88bd3" />
 
+- A single-use item that applies a slow, passive repair effect to a damaged piece of gear.
+- It will restore a total of **500 durability** at **1 dura per second**.
+- **To use:** Right click a item onto a Mending Slate 
+- Effect is removed once the 500 durability has been restored or the item is fully repaired.
