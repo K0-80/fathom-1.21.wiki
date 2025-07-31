@@ -19,3 +19,7 @@ _"What is broken can be remade."_
 - **Obtain a blank Q-Tip:** Hit any sheep with a stick.
 - **Create a Sampled Q-Tip:** Hit another player with a blank Q-Tip.
 - May be used for more intresting stuff in the future
+
+### Mending Slate
+<img width="250" height="136" alt="{3DF9BFB9-36CD-4505-8F6E-83A3D4AB7E54}" src="https://github.com/user-attachments/assets/7678d25a-92cc-4259-aff0-aa9cfc7c0f2e" />
+
