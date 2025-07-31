@@ -16,6 +16,7 @@ _"What is broken can be remade."_
 - **Create a Sampled Q-Tip:** Hit another player with a blank Q-Tip.
 - May be used for more intresting stuff in the future
 
-### <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/a6260628-e1eb-4832-9809-c15063f44bb1" /> Voodoo Doll
+![mutated](https://github.com/user-attachments/assets/09b3058c-0b76-459c-aabd-744fa3364141)
+### Voodoo Doll
 - Having this in your inventory prevents you from damaging the player it is bound to. (Other damage sources like end crystals and tnt will not be prevented.)
 - To make one: toss **4 Nether Wart**, **4 Hay Bales**, and a **Sampled Q-Tip** into a cauldron with water.
