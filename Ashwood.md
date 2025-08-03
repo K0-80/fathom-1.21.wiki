@@ -1,4 +1,4 @@
-"Its gaze follows you, even when no one is there."
+"All eyes on me."
 ![Ashwood](https://github.com/user-attachments/assets/54c401f4-594e-41bd-bd57-e428bdcf6944)
 
 #### Gaze (Passive)
