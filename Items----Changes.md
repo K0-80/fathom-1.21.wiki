@@ -27,3 +27,9 @@ _"What is broken can be remade."_
 - It will restore a total of **500 durability** at **1 dura per second**.
 - **To use:** Right click a item onto a Mending Slate 
 - Effect is removed once the 500 durability has been restored or the item is fully repaired.
+
+
+### Guise Armor trim
+
+- works like a normal armor trim.
+- when applied to a armor price, it will only show up on you when you lose health.
