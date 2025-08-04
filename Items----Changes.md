@@ -29,7 +29,7 @@ _"What is broken can be remade."_
 - Effect is removed once the 500 durability has been restored or the item is fully repaired.
 
 
-### Guise Armor trim
+### Guise Armor trim // Cosmetic
 
 - works like a normal armor trim.
 - when applied to a armor price, it will only show up on you when you lose health.
