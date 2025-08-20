@@ -17,6 +17,12 @@ This page details the custom status effects introduced by the Fathom mod.
 
 ---
 
+## ![Anti Gravity icon](https://github.com/K0-80/fathom-1.21/blob/master/src/main/resources/assets/fathom/textures/mob_effect/no_gravity.png?raw=true) Anti Gravity
+
+*   **Anti Gravity** Removes gravity from targted entity
+
+---
+
 ## ![Marked iocon](https://github.com/K0-80/fathom-1.21/blob/master/src/main/resources/assets/fathom/textures/mob_effect/wind_glow.png?raw=true) Marked
 
 *A vulnerability has been exposed.*
