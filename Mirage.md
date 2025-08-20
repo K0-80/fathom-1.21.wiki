@@ -7,7 +7,7 @@
 
 #### Active Ability: Shatterstep // Recall
 - **Activation:**
-    - **Shatterstep :** **Right-Click** Teleport forward 6 blocks. Apply levitation and blindness based on shards used.
+    - **Shatterstep:** **Right-Click** Teleport forward 6 blocks. Apply [[Anti Gravity]] and blindness with the duration based on shards used.
     - **Recall:** **Shift + Right-Click** Teleport backwards 6 blocks. Fire all active shards as homing projectiles.
 homing projectiles lose damage based on travel time.
 - **Cooldown:** **2 seconds**.
