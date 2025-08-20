@@ -12,7 +12,7 @@
 homing projectiles lose damage based on travel time.
 - **Cooldown:** **2 seconds**.
 
-### Enchantments (cooked)
+### Enchantments (they dont exist for now)
 - `Shatter (I-V)`: When your clone is destroyed (by `Phase-Swap` or expiring), it shatters, dealing 1/2/3/4/5 health of magic damage to all enemies within a 3-block radius and applying the Amethyst effect.
 - `Phase-Shift (I-III)`:
     - **Normal:** Teleport 2/4/6 blocks forward when summoning a clone.
