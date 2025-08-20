@@ -6,8 +6,8 @@
 - Taking damage removes 1 Shard.
 
 #### Active Ability: Shatterstep // Recall
-    - **Shatterstep:** **Right-Click** Teleport forward 6 blocks. Apply [Anti Gravity](https://github.com/K0-80/fathom-1.21/wiki/Status-Effects#-anti-gravity) and blindness with the duration based on shards used.
-    - **Recall:** **Shift + Right-Click** Teleport backwards 6 blocks. Fire all active shards as homing projectiles.
+- **Shatterstep:** **Right-Click** Teleport forward 6 blocks. Apply [Anti Gravity](https://github.com/K0-80/fathom-1.21/wiki/Status-Effects#-anti-gravity) and blindness with the duration based on shards used.
+- **Recall:** **Shift + Right-Click** Teleport backwards 6 blocks. Fire all active shards as homing projectiles.
 homing projectiles lose damage based on travel time.
 - **Cooldown:** **2 seconds**.
 
