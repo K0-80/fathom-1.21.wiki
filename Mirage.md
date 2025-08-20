@@ -2,7 +2,7 @@
 ![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
 
 #### Passive: Crystallize // Fracture
-- Critical hits generate 1 Shard (Max 5).
+- Charged attacked generate 1 Shard (Max 5).
 - Taking damage removes 1 Shard.
 
 #### Active Ability: Shatterstep // Recall
