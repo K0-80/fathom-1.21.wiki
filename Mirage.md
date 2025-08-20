@@ -1,19 +1,18 @@
 "In the midst of chaos, find opportunity."
 ![mirage](https://github.com/user-attachments/assets/c06af4f1-4055-49c5-af9d-999911026cc1)
-- The Mirage's power revolves around a stationary **Clone**.
-- The Clone can be destroyed in 1 hit by player damage and expires after **15 seconds**.
-- Anyone who hits the clone is tagged with the **Amethyst** effect.
 
-#### Passive: Enlightened (not implmented)
-- **On-Hit:** If you and your target are not grounded, summon a dagger that deals additional magic damage and applies a short burst of levitation to both you and your target.
+#### Passive: Crystallize // Fracture
+- Critical hits generate 1 Shard (Max 5).
+- Taking damage removes 1 Shard.
 
-#### Active Ability: Echo // Phase-Swap
+#### Active Ability: Shatterstep // Recall
 - **Activation:**
-    - **Echo:** **Right-Click** to place a stationary clone of yourself at your current location.
-    - **Phase-Swap:** **Right-Click** while a clone exists to teleport to its location, destroying it.
-- **Cooldown:** **1 second**.
+    - **Shatterstep :** **Right-Click** Teleport forward 6 blocks. Apply levitation and blindness based on shards used.
+    - **Recall:** **Shift + Right-Click** Teleport backwards 6 blocks. Fire all active shards as homing projectiles.
+homing projectiles lose damage based on travel time.
+- **Cooldown:** **2 seconds**.
 
-### Enchantments
+### Enchantments (cooked)
 - `Shatter (I-V)`: When your clone is destroyed (by `Phase-Swap` or expiring), it shatters, dealing 1/2/3/4/5 health of magic damage to all enemies within a 3-block radius and applying the Amethyst effect.
 - `Phase-Shift (I-III)`:
     - **Normal:** Teleport 2/4/6 blocks forward when summoning a clone.
