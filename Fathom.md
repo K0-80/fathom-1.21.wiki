@@ -4,13 +4,18 @@
 - **On-Hit:** Melee attacks apply 2 seconds of **Slowness** I.
 
 ### Ability: Throw
-- **Activation:** **Right-Click** to throw the anchor.
-- **Cooldown:** 3 seconds.
-- **Effect:** Throw the anchor as a trident like projectile (now with 33% less gravity!), deals 10 damage on hit.
+- **Activation:** **Right-Click** to throw the anchor. (now with 33% less gravity!)
+- **Effect:** Throw the anchor as a projectile, right click again to pull it back, deals 10 damage on hit.
 
 ### Enchantments
 - `Momentum (I-III)`: Increases the projectile velocity of the thrown anchor (by a lot).
 - `Maelstrom (I-III)`: Anchor can no longer hit entities, instead pulling any any nearby entities towards it when it lands.
 - `Resonance (I-III)`: Anchor now deals knockback to entities hit.
-
 Maelstrom and Resonance are mutually exclusive.
+
+
+
+- `Momentum (I-V)`: Build momentum by moving, charge time decreases with higher momentum, at max momentum charge time becomes 0.
+- `Undertow (I-III)`: Instead of pulling anchor back, launch yourself towards the location of the anchor.
+- `Tidal Tether (I)`: Tether yourself with the hit target, stopping you and the target from being outside of 10 blocks of each other.
+
