@@ -1,21 +1,14 @@
 "Noone escapes the undertow."
 ![anchor](https://github.com/user-attachments/assets/a783bf4c-3f33-4af4-8bdf-df5253166f7a)
 ### Passive: BONK
-- **On-Hit:** Melee attacks apply 2 seconds of **Slowness** I.
+- **On-Hit:** Melee attacks apply **Slowness** I for 0.5s.
 
 ### Ability: Throw
-- **Activation:** **Right-Click** to throw the anchor. (now with 33% less gravity!)
-- **Effect:** Throw the anchor as a projectile, right click again to pull it back, deals 10 damage on hit.
+- **Activation:** **Right-Click** to throw the anchor. (now with 80% less gravity!)
+- **Effect:** Throw the anchor as a projectile, right click again to pull it back, deals 10 damage on hit. Anchor has a max range of 30 blocks.
 
 ### Enchantments
-- `Momentum (I-V)`: Build momentum by moving, charge time decreases with higher momentum, at max momentum charge time becomes 0.
-- `Undertow (I-III)`: Instead of pulling anchor back, launch yourself towards the location of the anchor.
-- `Tidal Tether (I)`: Tether yourself with the hit target, stopping you and the target from being outside of 10 blocks of each other.
-
-
-###e
-- `Momentum (I-III)`: Increases the projectile velocity of the thrown anchor (by a lot).
-- `Maelstrom (I-III)`: Anchor can no longer hit entities, instead pulling any any nearby entities towards it when it lands.
-- `Resonance (I-III)`: Anchor now deals knockback to entities hit.
-Maelstrom and Resonance are mutually exclusive.
+- `Heave (I-V)`: Instead of pulling the anchor back, pressing **Right-Click** again while the anchor is out yanks *you* to the anchor's location.
+- `Undertow (I)`: Tether yourself with the hit target, stopping the target from being more then 30 blocks away from you. When pulling anchor back, pull any hit entity with it.
+- `Crushing Depth (I-III)`: When the anchor hits a block, it creates a lingering 4/6/8 block radius field of crushing water pressure. Enemies inside the field are afflicted with **Slowness II** and drown overtime.
 
