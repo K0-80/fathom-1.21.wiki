@@ -10,7 +10,7 @@
 - **Right-Click** to release all held Souls and unleash a massive AOE.
 - **Cooldown:** 5 seconds.
 - **Effect:**
-   - All targets hit by the AOE take **true damage** (1 damage per Soul).
+   - All targets hit by the AOE take **true damage** (0.5 per Soul).
    - If a target hit is afflicted with **[Blood Debt]**, the debt is consumed and they are afflicted with **[Hexed]** for 1s per soul.
    - **[Hexed] Status Effect:** Reduces all incoming healing by 25% * level.
 
@@ -22,4 +22,4 @@
 ### Enchantments 
 - `Rend (I-V)`: 5% chance per level to apply **mining fatigue I** for 2 seconds on hit.
 - `Devour (I-III)`: Heal 10%/20%/30% of damage dealt by cull, extra health is converted to absorption hearts at 50% efficacy.
-- `Malice (I)`: Blood debt can now stack up levels, Blood debt levels act as a multiplier for Damage of Cull and duration of Hexed applied.
+- `Malice (I)`: Blood debt effect can now stack up to level 3, Blood debt levels act as a **multiplier** for Damage of Cull and duration of Hexed applied.
