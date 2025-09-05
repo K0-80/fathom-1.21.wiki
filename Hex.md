@@ -10,7 +10,7 @@
 - **Right-Click** to release all held Souls and unleash a massive AOE.
 - **Cooldown:** 5 seconds.
 - **Effect:**
-   - All targets hit by the AOE take **true damage** (0.5 per Soul).
+   - All targets hit by the AOE take **true damage** (0.5 health per Soul).
    - If a target hit is afflicted with **[Blood Debt]**, the debt is consumed and they are afflicted with **[Hexed]** for 1s per soul.
    - **[Hexed] Status Effect:** Reduces all incoming healing by 25% * level.
 
