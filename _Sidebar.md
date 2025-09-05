@@ -8,6 +8,7 @@
 * [[Zephyr]]
 * [[Mirage]]
 * [[Ashwood]]
+* [[Equinox]]
 
 ---
 ### Mechanics
