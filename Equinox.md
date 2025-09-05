@@ -26,7 +26,7 @@
     - **Nightfall (Lux Form):** Create a sphere of shadow around you for 10 seconds, forcing your **Umbral** form.
     - **Penumbra (Twilight Form):** Creates a balanced domain around you for 10 seconds. While inside, charge generation is increased by 300%.
 
-### Enchantments INGNORE THIS
+### Enchantments 
 - `Luminance (I-III)`: Increases the charge gained from charged attacks by 15% per level.
 - `Total Eclipse (I)`: Enemies inside your **Daybreak** domain are afflicted with **Weakness I**. Enemies inside your **Nightfall** domain are afflicted with **Blindness**. Your **Penumbra** domain now also slowly pulls enemies towards its center.
 - `Focus (I-III)`: Decrees the width of Equilibrium by 50%, damage dealt is increased by 15% per level
